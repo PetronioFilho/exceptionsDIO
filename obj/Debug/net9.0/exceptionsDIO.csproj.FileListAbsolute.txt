@@ -1,0 +1,14 @@
+C:\cursos\dio\exceptionsDIO\bin\Debug\net9.0\exceptionsDIO.exe
+C:\cursos\dio\exceptionsDIO\bin\Debug\net9.0\exceptionsDIO.deps.json
+C:\cursos\dio\exceptionsDIO\bin\Debug\net9.0\exceptionsDIO.runtimeconfig.json
+C:\cursos\dio\exceptionsDIO\bin\Debug\net9.0\exceptionsDIO.dll
+C:\cursos\dio\exceptionsDIO\bin\Debug\net9.0\exceptionsDIO.pdb
+C:\cursos\dio\exceptionsDIO\obj\Debug\net9.0\exceptionsDIO.GeneratedMSBuildEditorConfig.editorconfig
+C:\cursos\dio\exceptionsDIO\obj\Debug\net9.0\exceptionsDIO.AssemblyInfoInputs.cache
+C:\cursos\dio\exceptionsDIO\obj\Debug\net9.0\exceptionsDIO.AssemblyInfo.cs
+C:\cursos\dio\exceptionsDIO\obj\Debug\net9.0\exceptionsDIO.csproj.CoreCompileInputs.cache
+C:\cursos\dio\exceptionsDIO\obj\Debug\net9.0\exceptionsDIO.dll
+C:\cursos\dio\exceptionsDIO\obj\Debug\net9.0\refint\exceptionsDIO.dll
+C:\cursos\dio\exceptionsDIO\obj\Debug\net9.0\exceptionsDIO.pdb
+C:\cursos\dio\exceptionsDIO\obj\Debug\net9.0\exceptionsDIO.genruntimeconfig.cache
+C:\cursos\dio\exceptionsDIO\obj\Debug\net9.0\ref\exceptionsDIO.dll
